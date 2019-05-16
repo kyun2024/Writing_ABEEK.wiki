@@ -1,5 +1,4 @@
 차원의 저주에 관한 자료를 정리해 놓는 곳입니다.
 
 http://norman3.github.io/prml/docs/chapter01/4.html 19/05/15 검색
-
 http://thesciencelife.com/archives/1001 19/05/15 검색
