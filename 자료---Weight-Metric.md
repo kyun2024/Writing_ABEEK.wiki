@@ -1,0 +1,1 @@
+https://www.researchgate.net/publication/265119582_A_r_c_h_i_v_e_o_f_S_I_D_A_weighted_metric_method_to_optimize_multi-response_robust_problems
